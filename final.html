@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🎉 Mystery Picnic Complete!</title>
+<link rel="stylesheet" href="style.css">
+<style>
+
+    /* Extra styling for the letter button and letter box */
+
+    #secretButton {
+
+      padding: 12px 25px;
+
+      font-size: 1.2rem;
+
+      background: #ff9f1c;
+
+      color: white;
+
+      border: none;
+
+      border-radius: 10px;
+
+      cursor: pointer;
+
+      margin-top: 20px;
+
+      transition: all 0.3s ease;
+
+    }
+
+    #secretButton:hover {
+
+      background: #ff6f00;
+
+      transform: translateY(-2px);
+
+    }
+
+    #letter {
+
+      display: none;
+
+      margin-top: 30px;
+
+      padding: 20px;
+
+      background: rgba(255, 255, 255, 0.9);
+
+      border-radius: 15px;
+
+      box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+
+      font-size: 1rem;
+
+      line-height: 1.6;
+
+      text-align: left;
+
+      white-space: pre-line;
+
+      max-width: 600px;
+
+      margin-left: auto;
+
+      margin-right: auto;
+
+    }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>🎉 Mystery Picnic Complete! 🌿🧺</h1>
+<p>Dear boyfriend, I hope you enjoyed the day with me 😏😂<br>
+
+    From your selfish girlfriend 💖</p>
+<button id="secretButton">Reveal Secret Message ✉️</button>
+<div id="letter">
+
+Dear Varun,
+
+I love you, and I always will. I’m not sure what challenges lie ahead for us or what ups and downs we’ll face, but I know that what we share is worth it.  
+
+You say words aren’t enough—but how will anyone ever begin to understand if we don’t give voice to what’s in our hearts?  
+
+You’ve brought so much joy into my life and have always cared about even the smallest things that matter to me. I know I may fall short sometimes, but please know that I’m trying. I’m learning, unlearning, and doing my best to be more present for you, to grow with you, and to love you better each day.  
+
+No matter where life takes us, you’ll always have a special place in my heart. You are my calm in the chaos, and my favorite person to come home to.
+
+I hope we continue to be silly together, understand one another, and grow together in ways that push us to be better—both as individuals and as partners. In ways that remind us love isn’t always perfect, but it’s always worth showing up for.
+</div>
+</div>
+<script>
+
+    const secretButton = document.getElementById('secretButton');
+
+    const letter = document.getElementById('letter');
+
+    secretButton.addEventListener('click', () => {
+
+      if(letter.style.display === "none") {
+
+        letter.style.display = "block";
+
+        secretButton.innerText = "Hide Secret Message ✉️";
+
+      } else {
+
+        letter.style.display = "none";
+
+        secretButton.innerText = "Reveal Secret Message ✉️";
+
+      }
+
+    });
+</script>
+</body>
+</html>
+ 

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clue 3 🧺</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>Clue 3 🧺</h1>
+<p>🧩 "You’ve climbed, you’ve huffed, you’ve powered through,<br>
+
+       Now here’s a treat, just for me and you!<br>
+
+       Find a spot where the grass is green,<br>
+
+       And we’ll sit, laugh, and snack — the perfect scene 😉 🍹."</p>
+<input type="text" id="answer" placeholder="Type your answer here">
+<button onclick="checkAnswer()">Submit</button>
+<p id="feedback"></p>
+</div>
+<script>
+
+    function checkAnswer() {
+
+      const userAnswer = document.getElementById('answer').value.trim().toLowerCase();
+
+      const feedback = document.getElementById('feedback');
+
+      if(userAnswer === "picnic") {
+
+        feedback.innerHTML = '🌞 Correct! <a href="clue4.html">Go to Clue 4 🧗‍♂️</a>';
+
+        feedback.style.color = 'green';
+
+      } else {
+
+        feedback.innerHTML = "Oops! Try again! 🌿";
+
+        feedback.style.color = 'red';
+
+      }
+
+    }
+</script>
+</body>
+</html>
+ 

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mystery Picnic Valentine’s Day</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>🧺 Mystery Picnic Adventure 🌿</h1>
+<p id="countdown">⏳ Counting down...</p>
+<p id="message">Your adventure unlocks soon! 🌞</p>
+<a id="startLink" href="clue1.html">Go to Clue 1 🍹</a>
+</div>
+<script>
+
+    const countdownEl = document.getElementById('countdown');
+
+    const messageEl = document.getElementById('message');
+
+    const startLink = document.getElementById('startLink');
+
+    startLink.style.display = 'none'; // hide until Feb 14
+
+    const valentine = new Date("Feb 14, 2026 00:00:00").getTime();
+
+    const timer = setInterval(() => {
+
+      const now = new Date().getTime();
+
+      const distance = valentine - now;
+
+      if(distance > 0) {
+
+        const days = Math.floor(distance / (1000*60*60*24));
+
+        const hours = Math.floor((distance % (1000*60*60*24)) / (1000*60*60));
+
+        const minutes = Math.floor((distance % (1000*60*60)) / (1000*60));
+
+        const seconds = Math.floor((distance % (1000*60)) / 1000);
+
+        countdownEl.innerHTML = `⏳ ${days}d ${hours}h ${minutes}m ${seconds}s`;
+
+      } else {
+
+        clearInterval(timer);
+
+        countdownEl.style.display = 'none';
+
+        messageEl.innerHTML = "🎉 Your adventure starts now! 🍹🌿";
+
+        startLink.style.display = 'inline-block';
+
+      }
+
+    }, 1000);
+</script>
+</body>
+</html>
+ 

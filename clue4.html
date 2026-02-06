@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clue 4 🧗‍♂️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>Clue 4 🧗‍♂️</h1>
+<p>🧩 "After food, we’re off to play,<br>
+
+       Where walls aren’t for walking, but for gripping your way!<br>
+
+       Step, reach, and climb up high,<br>
+
+       Find the final hint where hands touch the sky 🌿🍹."</p>
+<input type="text" id="answer" placeholder="Type your answer here">
+<button onclick="checkAnswer()">Submit</button>
+<p id="feedback"></p>
+</div>
+<script>
+
+    function checkAnswer() {
+
+      const userAnswer = document.getElementById('answer').value.trim().toLowerCase();
+
+      const feedback = document.getElementById('feedback');
+
+      if(userAnswer === "coburg climbing") {
+
+        feedback.innerHTML = '🎉 Woohoo! You did it! 🧺🌞 <a href="final.html">See your surprise 🥳</a>';
+
+        feedback.style.color = 'green';
+
+      } else {
+
+        feedback.innerHTML = "Not quite, keep trying! 🌿";
+
+        feedback.style.color = 'red';
+
+      }
+
+    }
+</script>
+</body>
+</html>
+ 
